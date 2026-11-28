@@ -1,11 +1,12 @@
 # SaaS Core: Frontend
 
-A lightweight React (Vite) UI for the multi-tenant [SaaS Core API](<backend-repo-link>).
+A lightweight React (Vite) UI for the multi-tenant [SaaS Core API](https://github.com/Ashutosh-kumar-code/Multitanant_Sass_Task_Backend).
 
 | | |
 |---|---|
-| Live app | `https://<your-app>.vercel.app` |
-| Backend API | `https://<your-render-service>.onrender.com` (Swagger at `/docs`) |
+| Live app | https://multitanant-sass-task-frontend-three.vercel.app |
+| Backend API | https://multitanant-sass-task-backend.onrender.com (Swagger: https://multitanant-sass-task-backend.onrender.com/docs) |
+| Backend repo | https://github.com/Ashutosh-kumar-code/Multitanant_Sass_Task_Backend |
 
 ## What it demonstrates
 
@@ -62,6 +63,6 @@ npm run dev              # http://localhost:5173
 ## Deploy (Vercel)
 
 1. Import the repo in Vercel (framework preset: **Vite**).
-2. Set the environment variable `VITE_API_URL=https://<your-render-service>.onrender.com`.
+2. Set the environment variable `VITE_API_URL=https://multitanant-sass-task-backend.onrender.com`.
 3. Deploy. `vercel.json` rewrites every path to `index.html` so client-side routes work.
 4. Add the Vercel URL to the backend's `CORS_ORIGINS`.
